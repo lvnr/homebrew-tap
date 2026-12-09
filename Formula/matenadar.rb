@@ -1,28 +1,28 @@
 class Matenadar < Formula
   desc "Typesetting engine for anything that prints, for people and agents"
   homepage "https://github.com/lvnr/matenadar"
-  version "0.4.2"
+  version "0.4.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lvnr/matenadar/releases/download/v0.4.2/matenadar-v0.4.2-aarch64-apple-darwin.tar.gz"
-      sha256 "79399f88a846fcbbf9d1d5654e20b4d078d2a5cc1d6629de5643b99922d5fd0a"
+      url "https://github.com/lvnr/matenadar/releases/download/v0.4.3/matenadar-v0.4.3-aarch64-apple-darwin.tar.gz"
+      sha256 "293fc273636adfcdfe4066b694be998b611241953f67fce0619f247bfae46f6a"
     end
     on_intel do
-      url "https://github.com/lvnr/matenadar/releases/download/v0.4.2/matenadar-v0.4.2-x86_64-apple-darwin.tar.gz"
-      sha256 "f8cb4f12ffa72a111b30cf3af82bc2144cda6f646a1043e4a2f069eeab25f692"
+      url "https://github.com/lvnr/matenadar/releases/download/v0.4.3/matenadar-v0.4.3-x86_64-apple-darwin.tar.gz"
+      sha256 "e9dd8f7747445346b7c9491b5b283dd49a7700fa016fbd0822119456ab7ab8d1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lvnr/matenadar/releases/download/v0.4.2/matenadar-v0.4.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c6173a5025728af2e32d9bcb93ef4081f5a1afe23aed3ffd6a1688b29d79cb82"
+      url "https://github.com/lvnr/matenadar/releases/download/v0.4.3/matenadar-v0.4.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4e4de3a08b63124e1b3e2979e84fca19a11c681178c37b73b119848618bfcfb3"
     end
     on_intel do
-      url "https://github.com/lvnr/matenadar/releases/download/v0.4.2/matenadar-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "06a77059629a8c2231e73ed1b52cc10a0961abcc84e6bc454af09e74c14581ee"
+      url "https://github.com/lvnr/matenadar/releases/download/v0.4.3/matenadar-v0.4.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bdc8caa6c041b249a3c2ca1f98e872648ba4a81e08da1662817d274daf021ac6"
     end
   end
 
